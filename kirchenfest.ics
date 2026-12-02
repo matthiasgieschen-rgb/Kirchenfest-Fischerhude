@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kirchenfest Fischerhude//DE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:kirchenfest-20270205@fischerhude
+DTSTAMP:20261202T120000Z
+DTSTART:20270205T140000Z
+DTEND:20270205T210000Z
+SUMMARY:Kirchenfest & Tanzkirche Fischerhude
+LOCATION:Liebfrauenkirche Fischerhude
+DESCRIPTION:15:00 Uhr – Basteln mit Kindern\n15:30 Uhr – Kaffee & Kuche
+ n in der Kirche\n17:30 Uhr – Chorgottesdienst\n18:15 Uhr – Suppe mit F
+ leisch und fleischlos\n19:00 Uhr – Livemusik „Ventilator“\n20:00 Uhr
+  – Tanzkirche mit Jörg Gebauer
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Erinnerung an das Kirchenfest Fischerhude
+END:VALARM
+END:VEVENT
+END:VCALENDAR
